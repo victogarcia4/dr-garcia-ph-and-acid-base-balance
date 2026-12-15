@@ -17,7 +17,7 @@ The outline uses 7.4 as a dividing line. The lesson uses the 7.35–7.45 arteria
 
 pH = −log₁₀ a(H⁺), often approximated as −log₁₀[H⁺] in dilute solutions. Dots show relative activity. The 0–14 scale is a common teaching window. Neutral pH depends on temperature. Fluid ranges illustrate variation and are not diagnostic cutoffs.
 
-The course references are Ch 02.docx.doc.md, section 2.2 G–H, and Shier, Hole’s Human Anatomy & Physiology, 15th edition, Chapter 2 PowerPoint slides 25–33. All examples use original wording and renders.
+The course references are Ch 02.docx.doc.md, section 2.2 G–H, and Chapter 2 lecture slides 25–33. All examples use original wording and renders.
 
 - [2.4 Inorganic Compounds](https://openstax.org/books/anatomy-and-physiology-2e/pages/2-4-inorganic-compounds-essential-to-human-functioning)
 - [26.4 Acid-Base Balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance)
